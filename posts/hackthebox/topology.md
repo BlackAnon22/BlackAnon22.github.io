@@ -1,3 +1,12 @@
+---
+title: "Topology"
+platform: htb
+date: 2023-10-31
+tags: ["LaTeX Injection", "Cronjob"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Topology
 # Level: Easy
 # OS: Linux

@@ -1,3 +1,12 @@
+---
+title: "Nibbles"
+platform: htb
+date: 2023-12-27
+tags: ["Default Credentials", "RCE", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Nibbles
 # Level: Easy
 # OS: Linux

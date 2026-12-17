@@ -1,3 +1,10 @@
+---
+title: "Opacity"
+platform: thm
+date: 2023-04-21
+tags: ["File Upload", "Cronjob"]
+---
+
 # Recon
 
 ## PortScanning

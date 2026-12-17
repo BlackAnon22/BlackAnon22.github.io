@@ -1,3 +1,10 @@
+---
+title: "Inject"
+platform: htb
+date: 2023-03-13
+tags: ["File Upload", "Directory Traversal", "Spring", "Ansible"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

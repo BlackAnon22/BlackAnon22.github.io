@@ -1,3 +1,10 @@
+---
+title: "Squid"
+platform: pg
+date: 2023-03-03
+tags: ["Squid Proxy", "phpMyAdmin"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

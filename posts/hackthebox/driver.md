@@ -1,3 +1,12 @@
+---
+title: "Driver"
+platform: htb
+date: 2023-10-22
+tags: ["Default Credentials", "Outdated Software"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Driver
 # Level: Easy
 # OS: Windows

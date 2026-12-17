@@ -1,3 +1,12 @@
+---
+title: "Pilgrimage"
+platform: htb
+date: 2023-10-05
+tags: ["Sensitive Data Exposure", "File Upload", "LFI", "Cronjob"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Pilgrimage
 # Level: Easy
 # OS: Linux

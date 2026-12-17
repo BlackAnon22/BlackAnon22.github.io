@@ -1,3 +1,10 @@
+---
+title: "Vega"
+platform: ptd
+date: 2023-03-05
+tags: ["Unsecured Credentials", "Heap Overflow Vulnerability"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

@@ -1,3 +1,10 @@
+---
+title: "CyberTalents 2022"
+platform: ctf
+date: 2022-10-09
+tags: []
+---
+
 <h2>Search_Engine WEB</h2>
 
 Lets start with searching for random things

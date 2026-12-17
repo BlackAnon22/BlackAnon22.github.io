@@ -1,3 +1,10 @@
+---
+title: "Command Injection"
+platform: psw
+date: 2023-08-29
+tags: []
+---
+
 # OS command injection, simple case
 <hr>
 

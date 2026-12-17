@@ -1,3 +1,12 @@
+---
+title: "Antique"
+platform: htb
+date: 2023-10-22
+tags: ["SNMP", "Telnet", "Port Forwarding"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Antique
 # Level: Easy
 # OS: Linux

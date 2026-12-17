@@ -1,3 +1,12 @@
+---
+title: "Cupidme"
+platform: echo
+date: 2023-09-27
+tags: ["File Upload", "OpenSMTPD RCE"]
+os: "Linux"
+level: "Intermediate"
+---
+
 # Box: Cupidme
 # Level: Intermediate
 # OS: Linux

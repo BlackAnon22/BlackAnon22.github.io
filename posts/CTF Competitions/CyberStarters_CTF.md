@@ -1,3 +1,10 @@
+---
+title: "CyberStarters CTF 2023"
+platform: ctf
+date: 2023-05-01
+tags: []
+---
+
 I participated in the CyberStarters CTF qualifier competition organized by the Diary of Hackers, took place between April 28th to April 30th 2023. For me personally I got to learn new things
 
 This is a writeup of the challenges I solved during the event. Lets jump right into it

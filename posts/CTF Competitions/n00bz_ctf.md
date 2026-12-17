@@ -1,3 +1,10 @@
+---
+title: "N00bz CTF"
+platform: ctf
+date: 2024-08-05
+tags: []
+---
+
 ![image](https://github.com/user-attachments/assets/19e5fe6f-9afa-4778-b421-8df1226d34e6)
 
 

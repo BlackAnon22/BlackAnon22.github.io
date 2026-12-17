@@ -1,0 +1,12 @@
+{%- assign w = include.w -%}
+{%- assign wsec = site.data.sections | where: "key", w.platform | first -%}
+{%- capture wtext -%}{{ w.title }} {{ wsec.name }} {{ w.os }} {{ w.level }} {{ w.tags | join: " " }}{%- endcapture -%}
+<a class="entry" href="{{ w.url | relative_url }}" data-title="{{ w.title | escape }}" data-date="{{ w.date | date: '%Y-%m-%d' }}" data-text="{{ wtext | downcase | escape }}">
+  <span class="t">{{ w.title }}</span>
+  <time class="d" datetime="{{ w.date | date: '%Y-%m-%d' }}">{{ w.date | date: "%-d %b %Y" }}</time>
+  <span class="k">
+    {%- if include.show_section %}<span class="plat">{{ wsec.name }}</span>{% endif -%}
+    {%- if w.os %}<span class="os">{{ w.os }}</span>{% endif -%}
+    {%- for t in w.tags %}<span>{{ t }}</span>{% endfor -%}
+  </span>
+</a>

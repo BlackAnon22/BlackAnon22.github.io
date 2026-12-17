@@ -1,3 +1,12 @@
+---
+title: "Grandpa"
+platform: htb
+date: 2023-09-20
+tags: ["Microsoft IIS", "Potato Attack"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Grandpa
 # Level: Easy
 # OS: Windows

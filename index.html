@@ -1,0 +1,59 @@
+---
+layout: default
+title: Writeups
+---
+{%- assign writeups = site.pages | where_exp: "p", "p.platform" | sort: "date" | reverse -%}
+<div class="wrap">
+  <div class="hero">
+    <p class="hello">Omolewa Samuel <span>·</span> BlackAnon</p>
+    <h1 class="headline">Writeups<i>.</i></h1>
+    <button type="button" class="bigsearch" data-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span class="ph-long">Search by box, platform or technique…</span><span class="ph-short">Search writeups…</span>
+      <span class="kbd">/</span>
+    </button>
+    <div class="quick">
+      <span>Jump to</span>
+      {%- for s in site.data.sections -%}
+        {%- assign n = writeups | where: "platform", s.key | size -%}
+        {%- if n > 0 %}<a class="pill" href="{{ '/writeups/' | append: s.key | append: '/' | relative_url }}">{{ s.name }}</a>{% endif -%}
+      {%- endfor %}
+    </div>
+  </div>
+
+  <section id="sections">
+    <div class="sec-title"><h2>Sections</h2><span>Pick a platform to see its writeups</span></div>
+    {%- for s in site.data.sections -%}
+      {%- assign list = writeups | where: "platform", s.key -%}
+      {%- if list.size > 0 %}
+      <a class="shelf" href="{{ '/writeups/' | append: s.key | append: '/' | relative_url }}">
+        <span class="badge">{{ s.short }}</span>
+        <span class="name">{{ s.name }}</span>
+        <span class="desc">{{ s.desc }}<small>Latest: {{ list.first.title }}</small></span>
+        <span class="count">{{ list.size }}</span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
+      {%- endif -%}
+    {%- endfor %}
+  </section>
+
+  <section class="block">
+    <div class="two">
+      <div>
+        <div class="sec-title"><h2>Latest</h2><span>Newest first</span></div>
+        {%- for w in writeups limit: 5 -%}
+          {% include entry.html w=w show_section=true %}
+        {%- endfor %}
+      </div>
+      <div class="about" id="about">
+        <div class="sec-title"><h2>About</h2><span></span></div>
+        <p><strong>I'm Omolewa Samuel</strong>, a.k.a. BlackAnon. I play CTFs and do ethical hacking and penetration testing, and I post the writeups, tricks and notes I pick up along the way.</p>
+        <div class="contact">
+          <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener"><span>GitHub</span><span>@{{ site.github_username }} ↗</span></a>
+          <a href="https://x.com/{{ site.twitter_username }}" target="_blank" rel="noopener"><span>X / Twitter</span><span>@{{ site.twitter_username }} ↗</span></a>
+          <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener"><span>LinkedIn</span><span>Omolewa Samuel ↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

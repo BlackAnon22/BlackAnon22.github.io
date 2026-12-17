@@ -1,3 +1,10 @@
+---
+title: "ABCCTF 2022"
+platform: ctf
+date: 2022-10-05
+tags: []
+---
+
 <h2>Hacker WEB -- 1500 Point</h2>
 
 ![image](https://user-images.githubusercontent.com/67879936/222437839-35208f50-0abc-4a67-922f-8ace04c55c0a.png)

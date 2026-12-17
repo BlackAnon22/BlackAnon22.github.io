@@ -1,3 +1,10 @@
+---
+title: "World Wide CTF"
+platform: ctf
+date: 2024-12-01
+tags: []
+---
+
 ![image](https://github.com/user-attachments/assets/fdb27919-3ef8-4661-82ac-368ea73d0e41)
 
 # Challenges Solved

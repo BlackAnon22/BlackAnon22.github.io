@@ -1,3 +1,12 @@
+---
+title: "Pandora"
+platform: htb
+date: 2023-11-05
+tags: ["SQLi", "RCE", "Path Hijacking"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Pandora
 # Level: Easy
 # OS: Linux

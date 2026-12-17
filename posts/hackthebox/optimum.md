@@ -1,3 +1,12 @@
+---
+title: "Optimum"
+platform: htb
+date: 2023-09-18
+tags: ["Rejetto", "Outdated Software"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Optimum
 # Level: Easy
 # OS: Windows

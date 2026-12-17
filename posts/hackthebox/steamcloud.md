@@ -1,3 +1,12 @@
+---
+title: "SteamCloud"
+platform: htb
+date: 2023-11-02
+tags: ["Kubelet", "RCE"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: SteamCloud
 # Level: Easy
 # OS: Linux

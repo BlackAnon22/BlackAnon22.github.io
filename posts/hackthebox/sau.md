@@ -1,3 +1,12 @@
+---
+title: "Sau"
+platform: htb
+date: 2023-10-01
+tags: ["SSRF", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Sau
 # Level: Easy
 # OS: Linux

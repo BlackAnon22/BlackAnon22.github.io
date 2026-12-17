@@ -1,3 +1,10 @@
+---
+title: "SQLi"
+platform: psw
+date: 2023-08-15
+tags: []
+---
+
 # SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
 <hr>
 

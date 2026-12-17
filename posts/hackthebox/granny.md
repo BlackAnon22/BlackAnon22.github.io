@@ -1,3 +1,12 @@
+---
+title: "Granny"
+platform: htb
+date: 2023-09-21
+tags: ["Microsoft IIS", "Potato Attack"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Granny
 # Level: Easy
 # OS: Windows

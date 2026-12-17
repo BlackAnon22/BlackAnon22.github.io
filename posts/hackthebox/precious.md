@@ -1,3 +1,12 @@
+---
+title: "Precious"
+platform: htb
+date: 2023-11-02
+tags: ["RCE", "Deserialization"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Precious
 # Level: Easy
 # OS: Linux

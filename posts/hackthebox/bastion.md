@@ -1,3 +1,12 @@
+---
+title: "Bastion"
+platform: htb
+date: 2023-09-17
+tags: ["Weak Authentication", "Disk Image", "Weak Encryption"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Bastion
 # Level: Easy
 # OS: Windows

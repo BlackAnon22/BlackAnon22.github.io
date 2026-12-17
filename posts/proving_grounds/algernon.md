@@ -1,3 +1,10 @@
+---
+title: "Algernon"
+platform: pg
+date: 2023-03-01
+tags: ["SmarterMail"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScan</h3>

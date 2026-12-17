@@ -1,3 +1,10 @@
+---
+title: "Flimsy"
+platform: pg
+date: 2023-03-05
+tags: ["APISIX RCE", "Cronjob", "APT-GET Exploitation"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

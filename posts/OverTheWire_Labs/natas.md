@@ -1,3 +1,10 @@
+---
+title: "Natas (Web) Labs"
+platform: otw
+date: 2023-07-13
+tags: []
+---
+
 I will be solving the Natas Labs from OverTheWire. OverTheWire is a platform that can help you learn and practice security concepts in the form of fun-filled games.
 
 PS: As I keep solving the labs, I'll be adding them to this writeup

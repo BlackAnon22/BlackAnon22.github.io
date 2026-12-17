@@ -1,3 +1,12 @@
+---
+title: "Anvil"
+platform: echo
+date: 2023-09-28
+tags: ["Privilege Escalation"]
+os: "Linux"
+level: "Intermediate"
+---
+
 # Box: Anvil
 # Level: Intermediate
 # OS: Linux

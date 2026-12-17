@@ -1,3 +1,10 @@
+---
+title: "CherryBlossom"
+platform: thm
+date: 2023-05-14
+tags: ["Steganography", "Crypto", "Password Cracking", "Buffer Overflow"]
+---
+
 ## CherryBlossom TryHackMe
 ## Difficulty = Hard
 <hr>

@@ -1,3 +1,11 @@
+---
+title: "Shoppy"
+platform: htb
+date: 2023-09-13
+tags: ["NoSQL", "Hash Cracking", "Docker"]
+level: "Easy"
+---
+
 # Box: Shoppy 
 # Level: Easy
 <hr>

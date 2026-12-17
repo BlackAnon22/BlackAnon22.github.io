@@ -1,3 +1,12 @@
+---
+title: "NodeBlog"
+platform: htb
+date: 2023-10-23
+tags: ["NoSQL", "XXE", "Node-Deserialization", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: NodeBlog
 # Level: Easy
 # OS: Linux

@@ -1,3 +1,12 @@
+---
+title: "Surveillance"
+platform: htb
+date: 2024-02-25
+tags: ["Outdated Software", "MySQL", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Medium"
+---
+
 # Box: Surveillance
 # Level: Medium
 # OS: Linux

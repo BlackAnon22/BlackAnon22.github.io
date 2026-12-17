@@ -1,3 +1,12 @@
+---
+title: "Busqueda"
+platform: htb
+date: 2023-10-30
+tags: ["Outdated Software", "Code Injection", "Hard-coded Credentials"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Busqueda
 # Level: Easy
 # OS: Linux
@@ -178,7 +187,7 @@ command:```sudo /usr/bin/python3 /opt/scripts/system-checkup.py docker-ps```
 
 We'll be using those container ids
 
-command:```sudo /usr/bin/python3 /opt/scripts/system-checkup.py docker-inspect '{{json .Config}}' 960873171e2e```
+{% raw %}command:```sudo /usr/bin/python3 /opt/scripts/system-checkup.py docker-inspect '{{json .Config}}' 960873171e2e```{% endraw %}
 
 ![image](https://github.com/BlackAnon22/BlackAnon22.github.io/assets/67879936/df070a85-c234-4de0-b37c-f4ea3560cf47)
 
@@ -186,7 +195,7 @@ cool, we were able to get the creds for a database ```gitea```
 
 Lets dump the content of the other container id
 
-command:```sudo /usr/bin/python3 /opt/scripts/system-checkup.py docker-inspect '{{json .Config}}' f84a6b33fb5a```
+{% raw %}command:```sudo /usr/bin/python3 /opt/scripts/system-checkup.py docker-inspect '{{json .Config}}' f84a6b33fb5a```{% endraw %}
 
 ![image](https://github.com/BlackAnon22/BlackAnon22.github.io/assets/67879936/f9fd5399-18b9-4234-a9af-672af1715397)
 

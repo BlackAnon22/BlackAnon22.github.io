@@ -1,3 +1,11 @@
+---
+title: "Smag Grotto"
+platform: thm
+date: 2023-06-26
+tags: ["Wireshark", "Cronjob", "Misconfigured Sudo Permissions"]
+level: "Easy"
+---
+
 ## Smag_Grotto TryHackMe
 ## Level: Easy
 <hr>

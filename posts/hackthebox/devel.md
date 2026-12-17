@@ -1,3 +1,11 @@
+---
+title: "Devel"
+platform: htb
+date: 2023-05-15
+tags: ["File Upload", "FTP RCE", "Kernel Exploit"]
+level: "Easy"
+---
+
 ## Devel HackTheBox
 ## Level: Easy
 <hr>

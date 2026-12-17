@@ -1,3 +1,10 @@
+---
+title: "Bratarina"
+platform: pg
+date: 2023-03-01
+tags: ["OpenSMTPD RCE"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

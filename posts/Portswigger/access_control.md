@@ -1,3 +1,10 @@
+---
+title: "Access Control"
+platform: psw
+date: 2023-09-08
+tags: []
+---
+
 # Unprotected admin functionality
 <hr>
 

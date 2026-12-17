@@ -1,3 +1,10 @@
+---
+title: "Path Traversal"
+platform: psw
+date: 2023-10-04
+tags: []
+---
+
 # Lab: File path traversal, simple case
 <hr>
 

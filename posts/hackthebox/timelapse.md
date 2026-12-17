@@ -1,3 +1,12 @@
+---
+title: "Timelapse"
+platform: htb
+date: 2023-10-08
+tags: ["Anonymous Access", "Password Cracking", "Active Directory"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Timelapse
 # Level: Easy
 # OS: Windows

@@ -1,3 +1,10 @@
+---
+title: "Twiggy"
+platform: pg
+date: 2023-03-01
+tags: ["Salt-API RCE"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

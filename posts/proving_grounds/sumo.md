@@ -1,3 +1,11 @@
+---
+title: "Sumo"
+platform: pg
+date: 2023-06-24
+tags: ["Shellshock", "Outdated Kernel"]
+level: "Easy"
+---
+
 ## Sumo Proving Grounds
 ## Level: Easy
 <hr>

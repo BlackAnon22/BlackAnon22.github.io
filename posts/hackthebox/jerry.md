@@ -1,3 +1,10 @@
+---
+title: "Jerry"
+platform: htb
+date: 2023-03-05
+tags: ["Tomcat", "Arbitrary File Upload", "Default Credentials"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

@@ -1,3 +1,12 @@
+---
+title: "Photobomb"
+platform: htb
+date: 2023-11-03
+tags: ["OS Command Injection", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Photobomb
 # Level: Easy
 # OS: Linux

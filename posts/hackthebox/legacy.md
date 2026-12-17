@@ -1,3 +1,11 @@
+---
+title: "Legacy"
+platform: htb
+date: 2023-05-15
+tags: ["SMB RCE"]
+level: "Easy"
+---
+
 ## Legacy HackTheBox
 ## Level:Easy
 <hr>

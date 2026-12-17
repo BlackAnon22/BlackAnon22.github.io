@@ -1,3 +1,12 @@
+---
+title: "Support"
+platform: htb
+date: 2023-11-01
+tags: ["Cryptography", "Information Disclosure", "LDAP"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Support
 # Level: Easy
 # OS: Windows

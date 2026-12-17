@@ -1,3 +1,11 @@
+---
+title: "Paper"
+platform: htb
+date: 2023-09-15
+tags: ["Outdated Software", "Information Disclosure", "Directory Traversal", "Polkit"]
+level: "Easy"
+---
+
 # Box: Paper
 # Level: Easy
 <hr>

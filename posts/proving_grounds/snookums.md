@@ -1,3 +1,10 @@
+---
+title: "Snookums"
+platform: pg
+date: 2023-03-05
+tags: ["RFI", "MySQL"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

@@ -1,3 +1,10 @@
+---
+title: "Exfiltrated"
+platform: pg
+date: 2023-03-04
+tags: ["Subrion RCE", "Cronjob", "ExifTool Vulnerability"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

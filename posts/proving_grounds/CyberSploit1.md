@@ -1,3 +1,11 @@
+---
+title: "CyberSploit1"
+platform: pg
+date: 2023-06-25
+tags: ["Linux", "Outdated Kernel"]
+level: "Easy"
+---
+
 ## CyberSploit1 Proving Grounds
 ## Level: Easy
 <hr>

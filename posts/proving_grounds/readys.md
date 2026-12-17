@@ -1,3 +1,10 @@
+---
+title: "Readys"
+platform: pg
+date: 2023-03-03
+tags: ["WordPress", "LFI", "Redis", "Cronjob"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

@@ -1,0 +1,59 @@
+# Each writeup sets `platform:` to one of these keys.
+# The order here is the order sections appear on the site.
+# To add a new platform, add an entry here, then create writeups/<key>.md
+# (copy any existing file in writeups/ and change `section:`).
+
+- key: htb
+  name: HackTheBox
+  short: HTB
+  desc: Retired Linux and Windows machines, from foothold to root.
+
+- key: thm
+  name: TryHackMe
+  short: THM
+  desc: Rooms and challenge boxes.
+
+- key: pg
+  name: Proving Grounds
+  short: PG
+  desc: OffSec practice machines.
+
+- key: ptd
+  name: PwnTillDawn
+  short: PTD
+  desc: Machines from the PwnTillDawn online battlefield.
+
+- key: echo
+  name: echoCTF
+  short: ECHO
+  desc: Targets from echoCTF.RED.
+
+- key: ctf
+  name: CTF Competitions
+  short: CTF
+  desc: Live, timed competitions.
+
+- key: psw
+  name: PortSwigger
+  short: PSW
+  desc: Web Security Academy labs, by vulnerability.
+
+- key: ptl
+  name: PentesterLab
+  short: PTL
+  desc: The free exercises and courses on PentesterLab.
+
+- key: otw
+  name: OverTheWire
+  short: OTW
+  desc: Wargames, starting with Natas.
+
+- key: blue
+  name: Blue Team
+  short: DFIR
+  desc: Forensics labs. An interest sparked by CTF challenges.
+
+- key: notes
+  name: Articles
+  short: NOTE
+  desc: Cheat sheets and study notes.

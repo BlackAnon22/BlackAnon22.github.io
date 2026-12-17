@@ -1,3 +1,10 @@
+---
+title: "Agile"
+platform: htb
+date: 2023-03-13
+tags: ["LFI", "IDOR", "SudoEdit"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

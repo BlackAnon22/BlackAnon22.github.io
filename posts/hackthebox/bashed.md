@@ -1,3 +1,12 @@
+---
+title: "Bashed"
+platform: htb
+date: 2023-12-27
+tags: ["OS Command Injection", "Code Execution"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Bashed
 # Level: Easy
 # OS: Linux

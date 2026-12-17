@@ -100,7 +100,7 @@ Lets view the content of this file
 ```
 nice nice.
 
-Now, lets test this for ssti, we'll start by using a simple payload ```{{7*7}}```, In this case, ```7*7``` is a simple arithmetic expression that calculates the product of 7 and 7, which is ```49```. So, when the template is processed, ```{{7*7}}``` would be replaced by ```49```.
+{% raw %}Now, lets test this for ssti, we'll start by using a simple payload ```{{7*7}}```, In this case, ```7*7``` is a simple arithmetic expression that calculates the product of 7 and 7, which is ```49```. So, when the template is processed, ```{{7*7}}``` would be replaced by ```49```.{% endraw %}
 
 To convert this to an image, we'll be using this online [tool](https://smallseotools.com/text-to-image/)
 

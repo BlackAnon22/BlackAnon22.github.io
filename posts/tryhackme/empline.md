@@ -1,3 +1,10 @@
+---
+title: "Empline"
+platform: thm
+date: 2023-05-12
+tags: ["File Upload", "XXE", "Linux Capabilities"]
+---
+
 # Recon
 
 ## Portscanning

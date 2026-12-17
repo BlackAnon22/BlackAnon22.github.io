@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{%- if page.platform -%}
+  {%- assign s = site.data.sections | where: "key", page.platform | first -%}
+  {%- assign list = site.pages | where: "platform", page.platform | sort: "date" | reverse -%}
+  {%- for w in list -%}
+    {%- if w.url == page.url -%}
+      {%- assign i = forloop.index0 -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign newer_i = i | minus: 1 -%}
+  {%- assign older_i = i | plus: 1 -%}
+  {%- if i > 0 %}{% assign newer = list[newer_i] %}{% else %}{% assign newer = nil %}{% endif -%}
+  {%- if older_i < list.size %}{% assign older = list[older_i] %}{% else %}{% assign older = nil %}{% endif -%}
+{%- endif -%}
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/#sections' | relative_url }}">Sections</a>
+    {%- if s %}<span>/</span><a href="{{ '/writeups/' | append: s.key | append: '/' | relative_url }}">{{ s.name }}</a>{% endif %}
+    {%- if page.title %}<span>/</span><span>{{ page.title }}</span>{% endif %}
+  </nav>
+  <article class="post">
+    {%- if page.platform %}
+    <header class="post-head">
+      <h1>{{ page.title }}</h1>
+      <div class="meta" id="postMeta">
+        <a class="plat" href="{{ '/writeups/' | append: s.key | append: '/' | relative_url }}">{{ s.name }}</a>
+        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time>
+        {%- assign words = content | strip_html | number_of_words -%}
+        {%- assign mins = words | divided_by: 200 | plus: 1 %}
+        <span>{{ mins }} min read</span>
+        {%- if page.level %}<span class="chip">{{ page.level }}</span>{% endif -%}
+        {%- if page.os %}<span class="chip">{{ page.os }}</span>{% endif %}
+      </div>
+      {%- if page.tags.size > 0 %}
+      <div class="tags">{% for t in page.tags %}<button type="button" class="pill" data-search="{{ t | escape }}">{{ t }}</button>{% endfor %}</div>
+      {%- endif %}
+    </header>
+    {%- endif %}
+    <div class="prose">
+      {{ content }}
+    </div>
+    {%- if newer or older %}
+    <nav class="pager" aria-label="More {{ s.name }} writeups">
+      {%- if older %}<a href="{{ older.url | relative_url }}"><small>← Older</small><b>{{ older.title }}</b></a>{% else %}<span></span>{% endif -%}
+      {%- if newer %}<a class="next" href="{{ newer.url | relative_url }}"><small>Newer →</small><b>{{ newer.title }}</b></a>{% else %}<span></span>{% endif -%}
+    </nav>
+    {%- endif %}
+  </article>
+</div>

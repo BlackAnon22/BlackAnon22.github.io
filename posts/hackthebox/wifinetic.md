@@ -1,3 +1,12 @@
+---
+title: "Wifinetic"
+platform: htb
+date: 2023-10-20
+tags: ["Information Disclosure", "WiFi Hacking"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Wifinetic
 # Level: Easy
 # OS: Linux

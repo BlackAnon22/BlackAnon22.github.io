@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{%- assign s = site.data.sections | where: "key", page.section | first -%}
+{%- assign list = site.pages | where: "platform", page.section | sort: "date" | reverse -%}
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/#sections' | relative_url }}">← All sections</a></nav>
+  <div class="page-head">
+    <div><h1>{{ s.name }}</h1><p>{{ s.desc }}</p></div>
+    <div class="big"><b>{{ list.size }}</b> writeup{% if list.size != 1 %}s{% endif %}</div>
+  </div>
+  <div class="tools">
+    <label class="field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="sQ" type="search" placeholder="Filter {{ s.name }} writeups…" aria-label="Filter writeups in this section">
+    </label>
+    <select id="sSort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+      <option value="az">A to Z</option>
+    </select>
+  </div>
+  <div id="sList">
+    {%- for w in list -%}
+      {% include entry.html w=w %}
+    {%- endfor -%}
+  </div>
+  <div class="empty" id="sEmpty" hidden><b>Nothing matches</b>Try another word, or search every section with <span class="kbd">/</span></div>
+  <div class="others">
+    <span>Other sections:</span>
+    {%- assign all = site.pages | where_exp: "p", "p.platform" -%}
+    {%- for o in site.data.sections -%}
+      {%- assign n = all | where: "platform", o.key | size -%}
+      {%- if o.key != s.key and n > 0 %}<a class="pill" href="{{ '/writeups/' | append: o.key | append: '/' | relative_url }}">{{ o.name }}</a>{% endif -%}
+    {%- endfor %}
+  </div>
+</div>

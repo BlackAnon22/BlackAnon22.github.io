@@ -1,3 +1,12 @@
+---
+title: "MetaTwo"
+platform: htb
+date: 2023-11-05
+tags: ["SQLi", "XXE", "Weak Credentials"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: MetaTwo
 # Level: Easy
 # OS: Linux

@@ -1,11 +1,29 @@
-theme: jekyll-theme-hacker
-title: root💀bl4ck4non-sec:~#
-description: Hack. Eat. Sleep. Repeat!!!
-show_downloads: false
-show_repo: false
+title: BlackAnon
+description: Penetration testing and CTF writeups by Omolewa Samuel (BlackAnon). Hack. Eat. Sleep. Repeat.
+author: Omolewa Samuel
+url: https://blackanon22.github.io
 
-gems:
-- jekyll-sitemap
+github_username: BlackAnon22
+twitter_username: BlackAnon22
+linkedin_username: omolewa-samuel-1685a4205
 
-whitelist:
-- jekyll-sitemap
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - ADDING_WRITEUPS.md
+
+# Every page under posts/ uses the writeup layout.
+defaults:
+  - scope:
+      path: "posts"
+    values:
+      layout: page

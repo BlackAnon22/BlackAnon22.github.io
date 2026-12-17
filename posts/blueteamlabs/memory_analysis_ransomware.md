@@ -1,3 +1,10 @@
+---
+title: "Memory Analysis - Ransomware"
+platform: blue
+date: 2024-08-01
+tags: []
+---
+
 # What is Volatility??
 
 Volatility is an open-source memory forensics framework used for incident response and malware analysis. Developed in Python, it allows investigators to analyze RAM dumps to uncover details about running processes, network connections, and other system activities. Volatility supports various operating systems including Windows, macOS, and Linux, and works with multiple memory dump formats. Key functionalities include scanning for processes, detecting hidden services, and recovering deleted files using specialized plugins. The framework is widely utilized by digital forensic experts for its comprehensive analysis capabilities and flexibility.

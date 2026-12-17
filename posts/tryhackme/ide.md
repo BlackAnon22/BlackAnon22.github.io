@@ -1,3 +1,10 @@
+---
+title: "IDE"
+platform: thm
+date: 2023-03-03
+tags: ["Cadever RCE", "Misconfigured Sudo Permissions"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

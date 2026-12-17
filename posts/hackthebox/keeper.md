@@ -1,3 +1,12 @@
+---
+title: "Keeper"
+platform: htb
+date: 2023-10-21
+tags: ["Default Credentials", "Information Disclosure", "KeePass"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Keeper
 # Level: Easy
 # OS: Linux

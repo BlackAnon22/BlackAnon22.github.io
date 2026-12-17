@@ -1,3 +1,12 @@
+---
+title: "CozyHosting"
+platform: htb
+date: 2023-10-20
+tags: ["Command Injection", "PostgreSQL", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: CozyHosting
 # Level: Easy
 # OS: Linux

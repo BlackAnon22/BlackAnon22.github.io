@@ -1,3 +1,10 @@
+---
+title: "Chocolate Factory"
+platform: thm
+date: 2023-03-10
+tags: ["Command Injection", "Misconfigured Sudo Permissions"]
+---
+
 <h2>Recon</h2>
 
 <h3>PortScanning</h3>

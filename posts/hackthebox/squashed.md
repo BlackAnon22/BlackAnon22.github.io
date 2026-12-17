@@ -1,3 +1,12 @@
+---
+title: "Squashed"
+platform: htb
+date: 2023-10-26
+tags: ["NFS", "Arbitrary File Upload"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Squashed
 # Level: Easy
 # OS: Linux

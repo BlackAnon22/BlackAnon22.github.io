@@ -1,3 +1,10 @@
+---
+title: "API Testing"
+platform: psw
+date: 2024-10-22
+tags: []
+---
+
 # Lab: Exploiting an API endpoint using documentation
 <hr>
 

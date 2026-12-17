@@ -1,3 +1,12 @@
+---
+title: "Blue"
+platform: htb
+date: 2023-09-16
+tags: ["EternalBlue", "RCE"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Blue
 # Level: Easy
 # OS: Windows

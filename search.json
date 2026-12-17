@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /search.json
+---
+{%- assign writeups = site.pages | where_exp: "p", "p.platform" | sort: "date" | reverse -%}
+[
+{%- for w in writeups -%}
+  {%- assign wsec = site.data.sections | where: "key", w.platform | first -%}
+  {"title":{{ w.title | jsonify }},"url":{{ w.url | relative_url | jsonify }},"section":{{ wsec.name | jsonify }},"short":{{ wsec.short | jsonify }},"date":"{{ w.date | date: '%Y-%m-%d' }}","os":{{ w.os | default: "" | jsonify }},"level":{{ w.level | default: "" | jsonify }},"tags":{{ w.tags | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]

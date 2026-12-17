@@ -1,3 +1,12 @@
+---
+title: "Heist"
+platform: htb
+date: 2023-10-11
+tags: ["Information Disclosure", "Password Cracking"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box Name: Heist
 # Level: Easy
 # OS: Windows

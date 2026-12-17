@@ -1,3 +1,12 @@
+---
+title: "Return"
+platform: htb
+date: 2023-10-14
+tags: ["LDAP", "Local Groups"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Return
 # Level: Easy
 # OS: Windows

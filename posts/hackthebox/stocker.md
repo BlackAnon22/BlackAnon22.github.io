@@ -1,3 +1,12 @@
+---
+title: "Stocker"
+platform: htb
+date: 2023-10-24
+tags: ["NoSQL", "Directory Traversal", "Misconfigured Sudo Permissions"]
+os: "Linux"
+level: "Easy"
+---
+
 # Box: Stocker
 # Level: Easy
 # OS: Linux

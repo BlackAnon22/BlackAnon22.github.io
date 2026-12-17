@@ -1,3 +1,12 @@
+---
+title: "Arctic"
+platform: htb
+date: 2023-09-25
+tags: ["Adobe ColdFusion", "Outdated Kernel"]
+os: "Windows"
+level: "Easy"
+---
+
 # Box: Arctic
 # Level: Easy
 # OS: Windows

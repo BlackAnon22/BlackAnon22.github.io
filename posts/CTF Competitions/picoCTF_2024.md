@@ -1,3 +1,10 @@
+---
+title: "picoCTF 2024"
+platform: ctf
+date: 2024-04-02
+tags: []
+---
+
 My teammates(LocalMen) and I participated in the picoCTF_2024 organized by Carnegie Mellon University, which took place between March 12, 2024 to March 26, 2024. It was a great learning experience and I really learnt a lot.
 
 ![image](https://github.com/BlackAnon22/BlackAnon22.github.io/assets/67879936/f184606e-ebd7-44f1-ae7c-3e84cb63a7f3)

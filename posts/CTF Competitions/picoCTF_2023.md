@@ -1,3 +1,10 @@
+---
+title: "picoCTF 2023"
+platform: ctf
+date: 2023-04-01
+tags: []
+---
+
 My teammates(Phantom_Troupe) and I participated in the picoCTF_2023 organized by Carnegie Mellon University, which took place between March 14, 2023 to March 28, 2023. It was a great learning experience and I really learnt a lot.
 
 ![image](https://user-images.githubusercontent.com/67879936/229220285-466d1802-8884-4a95-9072-e005406f8e6f.png)
