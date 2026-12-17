@@ -421,7 +421,7 @@ Boom!!! We got a shell as ```nt Authority\System```. Found the flag in ```C:\Use
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

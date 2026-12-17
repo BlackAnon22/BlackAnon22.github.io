@@ -233,7 +233,7 @@ Boom!!! We got the root shell. Also as you can see we found the second flag in t
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

@@ -223,7 +223,7 @@ Boom!!! We got the root shell
 
 That will be all for now
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

@@ -371,7 +371,7 @@ Boom!!! We got a shell as ```nt authority\system```. To get the flag ```C:\Users
 
 That will be all today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

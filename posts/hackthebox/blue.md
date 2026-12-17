@@ -225,7 +225,7 @@ So, you can choose to either use the metasploit exploitation process or the manu
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

@@ -1642,7 +1642,7 @@ Till Next Time :xD
 
 
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

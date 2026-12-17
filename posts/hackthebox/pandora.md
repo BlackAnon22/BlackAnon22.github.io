@@ -283,7 +283,7 @@ nice nice, we were able to spawn a root shell😎.
 
 That will be all for today
 <br><br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

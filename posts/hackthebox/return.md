@@ -194,7 +194,7 @@ Nice stuff hehe, we spawned a shell as ```nt authority\system```.
 
 That will be all for today
 <br><br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

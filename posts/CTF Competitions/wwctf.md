@@ -151,7 +151,7 @@ Till Next Time :xD
 
 
 
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

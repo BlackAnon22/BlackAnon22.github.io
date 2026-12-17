@@ -330,7 +330,7 @@ Boom!!! We got a shell as user nt authority\system which is the highest level of
 
 That'll be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

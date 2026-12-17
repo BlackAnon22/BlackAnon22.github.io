@@ -285,7 +285,7 @@ Found the last flag in the ```/var/lib/jenkins/users/FLAG69_7705914462374786576`
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

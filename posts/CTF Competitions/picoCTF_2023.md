@@ -2456,7 +2456,7 @@ take a look [here](https://github.com/Cyberguru1/PicoCTF2023_Writeup/blob/master
 You can also take a look at [cybermma](https://medium.com/@cybermma0/ctf-writeup-picoctf-2023-99ea5d0e28bc) writeup
 
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

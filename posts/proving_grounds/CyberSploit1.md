@@ -208,7 +208,7 @@ cool, we got a shell as root😎
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

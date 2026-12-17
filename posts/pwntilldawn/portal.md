@@ -214,7 +214,7 @@ Boom!!! We got a shell as ```root``` user. Also, we found the flag in the ```/ro
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

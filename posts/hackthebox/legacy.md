@@ -345,7 +345,7 @@ Nice😎, we got a shell a shell as the highest privileged user. You can go ahea
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

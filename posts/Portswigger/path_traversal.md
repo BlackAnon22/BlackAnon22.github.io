@@ -200,7 +200,7 @@ We have successfully solved this lab.
 
 This marks the end of the Path Traversal labs😎
 <br><br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

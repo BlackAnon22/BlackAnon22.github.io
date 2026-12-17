@@ -205,7 +205,7 @@ With this url displayed I think we got oursleves an LFI(Local File Inclusion)
 
 To be able to read the source code we can use a PHP wrapper filter. In this case we will use the one that encodes the content in base64
 
-If you want to read more on PHP wrapper filter you can use this [link]([PayloadsAllTheThings — Wrapper php://filter](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion#wrapper-phpfilter))
+If you want to read more on PHP wrapper filter you can use this [link](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion#wrapper-phpfilter)
 
 Here is how we can actually use it for our host
 
@@ -399,7 +399,7 @@ Root Flag:```thm{p4th_v4r1abl3_expl01tat1ion_f0r_v3rt1c4l_pr1v1l3g3_3sc4ll4t10n}
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 

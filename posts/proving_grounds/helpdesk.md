@@ -272,7 +272,7 @@ So, when you try this from your end, you should get a reverse shell back to your
 
 That will be all for today
 <br> <br>
-[Back To Home](../../index.md)
+[Back To Home](/)
 
 
 
